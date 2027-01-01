@@ -1,19 +1,12 @@
-## Installation Instructions  ...  (Deutsch weiter unten)
+# Install Wolf Nav
 
-### English:
+Requires Android 8 or newer.
 
-Download the ACH3_Data_Setup.exe file.
-Run the installer and follow the instructions.
-Start the program from the Start menu or desktop shortcut.
+1. Copy `Wolf_Nav.apk` to your phone and tap it.
+2. If asked, allow **Install unknown apps**, then tap **Install**.
+3. Open Wolf Nav and allow **precise location**.
+4. On Wi-Fi, tap **Download Philippines now** (about 500 MB plus the road network).
 
-Note on Windows warnings: The installer is currently not code-signed, so Windows SmartScreen may show a warning. Click "More info" and then "Run anyway" to continue.
+**Update:** install the new APK over the old one. Your saved places and map are kept.
 
----
-
-### Deutsch:
-
-ACH3_Data_Setup.exe Datei herunterladen.
-Den Installer ausführen und den Anweisungen folgen.
-Programm über das Startmenü oder die Desktop-Verknüpfung starten.
-
-Hinweis zu Windows-Warnungen: Der Installer ist derzeit nicht digital signiert. Windows SmartScreen kann deshalb „Der Computer wurde durch Windows geschützt“ anzeigen. Über „Weitere Informationen“ und „Trotzdem ausführen“ lässt sich die Installation fortsetzen.
+**Voice guidance** is off by default. Turn it on under **Options > Voice guidance**.
